@@ -3,6 +3,7 @@ a. Breve descripción del problema
 El programa es un juego de cartas de modalidad 1v1. El objetivo del juego es bajar la vida del jugador a 0 para ganar. Para ello cada jugador cuenta con una cantidad de 20 cartas, las cuales tendrá que usar para bajar en 1000 puntos la vida de su adversario. Cada carta tiene características especiales que las harán útiles durante el juego. Principalmente existen 3 tipos de cartas: Esbirros,Hechizos y Secretos. El uso de cada carta tiene un coste en maná, el cual se regenerará en un 25% cada turno hasta llenar su máximo(2000). Además para mayor análisis de jugadas cada jugador dispone de un historial de cada jugada que se ha llevado al cabo en el juego.
 
 b. Diagrama de clases en formato JPEG o PNG
+![](https://i.ibb.co/RBHpP69/Diagrama-Clases-proyecto1-2.png)
 
 
 c. Diagrama de arquitectura en formato JPEG o PNG.

@@ -21,3 +21,6 @@ f. Lecciones aprendidas, donde se describan los retos enfrentados por el equipo 
 sugerencia de cómo gestionarlos en el futuro.
 
 Principalmente entre los retos que tuvimos fueron la implementación de nuevos conceptos que ambos desconocíamos y a los cuales debíamos adaptarnos. Otro reto que también podría ser considerado una fortaleza era que ambos integrantes eran muy hábiles en diferentes ámbitos, lo que permitía una complementación ideal, sin embargo a la hora de trabajar en conjunto hacía más difícil un entendimiento entre que pensaba el uno y el otro. Otro reto fue el uso de JavaFX el cuál fue más complicado al inicio, pero una vez superado no hubo mayor complicación. En general el reto fue adaptarnos a nuevos conceptos, nuevas ideas y combinar de manera eficiente ambas destrezas, pero todos los retos fueron superados con el tiempo y la buena comunicación
+
+g. Plan de Iteraciones
+![](https://i.ibb.co/L5C4jWh/Plan-de-Iteraciones.png)

@@ -25,3 +25,7 @@ Principalmente entre los retos que tuvimos fueron la implementación de nuevos c
 
 g. Plan de Iteraciones
 ![](https://i.ibb.co/L5C4jWh/Plan-de-Iteraciones.png)
+
+h.AZUREDEVOPS
+
+[AZURE LINK](https://dev.azure.com/marchotm001/ProyectoCE/_workitems/recentlyupdated/)
